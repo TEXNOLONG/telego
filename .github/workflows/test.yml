@@ -55,7 +55,7 @@ jobs:
         run: sh dist/test-go.sh -coverprofile=coverage.out -covermode=atomic ./pkg/...
 
       - name: Upload coverage to Codecov
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           files: coverage.out
           fail_ci_if_error: false
